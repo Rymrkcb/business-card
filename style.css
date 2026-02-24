@@ -1,0 +1,37 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+.card{
+    margin:0 auto;
+    display: flex;
+    width: 500px;
+    height: 250px;
+    background: linear-gradient(rgba(21, 129, 127, 0.8)),rgba(103, 78, 78, 0.8) url(./images/f22.jpg) center/cover ;
+    padding: 15px;
+    justify-content: space-around;
+    border-bottom: 10px solid #d8cefe;
+}
+.reymark{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    opacity: 1;
+    margin-top: 25px;
+    margin-right: 263px;
+}
+.top-img{
+    margin-top: 25px;
+    width: 200px;
+    height: 200px;
+    position: relative;
+}
+.reymark:hover{
+    opacity: 0;
+}
+.hero{
+    margin-top: 50px;
+    text-align: center;
+}
